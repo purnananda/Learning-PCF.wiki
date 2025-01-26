@@ -1,0 +1,1 @@
+This PCF component was created to learn about input, output, and change event handling using an input textbox control.
